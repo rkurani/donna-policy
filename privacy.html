@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Donna EA — Privacy Policy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:680px;margin:60px auto;padding:0 20px;color:#222}
+    h1,h2{font-weight:600} h1{margin-bottom:8px} h2{margin-top:32px}
+    .sub{color:#666;margin-bottom:36px}
+    a{color:#0055cc}
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="sub">Donna EA. Last updated: <span id="d"></span>.</p>
+
+  <h2>1. Scope</h2>
+  <p>Donna EA ("the application") is a private, single-user executive assistant operated by Ravi Kurani for his own use. It has exactly one user. It is not offered to, accessible by, or marketed to anyone else. This policy describes how the application handles data belonging to its sole operator.</p>
+
+  <h2>2. Data accessed via Google OAuth</h2>
+  <p>With the operator's consent, the application requests access to:</p>
+  <ul>
+    <li>Gmail messages and drafts (gmail.modify scope) — to read inbox messages and create drafts. Sending is blocked at the OAuth client level.</li>
+    <li>Google Calendar events (calendar.readonly scope) — to read upcoming and recent events.</li>
+    <li>Google Drive metadata (drive.metadata.readonly or drive.readonly) — to locate files referenced in conversation.</li>
+  </ul>
+
+  <h2>3. How data is used</h2>
+  <p>Data accessed via OAuth is used solely to perform the operator's own requests, such as searching their own inbox, summarizing their own calendar, or drafting reply messages they will review and send manually. No data is shared with third parties for marketing, advertising, profiling, or analytics. The application does not retain copies of message bodies beyond the request-response lifecycle, except for conversation context maintained per-session for the operator's own benefit.</p>
+
+  <h2>4. Data storage</h2>
+  <p>OAuth refresh tokens are stored on a Google Cloud Compute Engine virtual machine controlled by the operator, encrypted at rest via the system keyring. No data is stored in a database accessible by anyone else. There is no analytics pipeline. There is no telemetry.</p>
+
+  <h2>5. Third-party processing</h2>
+  <p>Message content is forwarded only to Anthropic's Claude API (for AI reasoning) and, when explicitly invoked by the operator, to Perplexity's API (for research synthesis) — solely to process operator requests. No content is forwarded to any other third party. Anthropic and Perplexity's privacy policies govern their own handling of the forwarded content.</p>
+
+  <h2>6. No public access</h2>
+  <p>The application has no signup flow, no public interface, no other users. It exists only on a private Telegram bot whose chat ID is hard-coded to the operator's Telegram account, and on a private HTTP API protected by a single shared API key.</p>
+
+  <h2>7. Data deletion</h2>
+  <p>The operator may revoke OAuth grants at any time via <a href="https://myaccount.google.com/permissions">Google Account permissions</a>. Upon revocation, the application loses all access. Local data on the operator's own virtual machine may be deleted by the operator at any time.</p>
+
+  <h2>8. Contact</h2>
+  <p>Operator and sole user: Ravi Kurani. Email: <a href="mailto:ravi@standardwater.co">ravi@standardwater.co</a>.</p>
+
+  <p><a href="index.html">← Donna EA</a></p>
+  <script>document.getElementById('d').textContent = new Date().toISOString().slice(0,10);</script>
+</body>
+</html>
